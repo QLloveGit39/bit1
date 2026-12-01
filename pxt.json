@@ -1,10 +1,12 @@
 {
-    "name": "1",
+    "name": "MicroBit Timer",
     "description": "",
     "dependencies": {
+        "1": "github:qllovegit39/bit1#14c88df9b30fbee07f29c98cd010bf8363c77bb6",
         "core": "*",
         "radio": "*",
-        "microphone": "*"
+        "microphone": "*",
+        "datalogger": "*"
     },
     "files": [
         "main.blocks",
